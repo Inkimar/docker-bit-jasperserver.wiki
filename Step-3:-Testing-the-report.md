@@ -7,3 +7,5 @@ Followed step-1 and step-2
 2. Choose 'Run' or simply press the 'FyndIN'
 
 if successful, your report should be visible.
+
+![example](https://owncloud.nrm.se/index.php/s/wDZDLOFflhNRGUN)
