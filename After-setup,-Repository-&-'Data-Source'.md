@@ -6,7 +6,7 @@
 2. NAME = 'RCReports'
 3. Right-click on 'root'-folder -> 'Add Resource' -> 'Data Source'
 
-### New form
+### New form -> 'Data Source'
 
 1. JDBC
 2. JDBC DRIVER -> 'NOT INSTALLED MS SQL SERVER 2005 ' [Add Driver ...)
@@ -17,4 +17,4 @@
 7. -> replace 'localhost' and 'dbname'
 8. use user ****** with psw *****
 9. Press press [TEST CONNECTION]-button -> IF OK -> 'connection passed' (in green-colour)
-10. save the db-connection with a name.
+10. save the db-connection with a name (i.e **'RINGdb05**').
