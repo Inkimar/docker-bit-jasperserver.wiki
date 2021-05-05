@@ -24,4 +24,5 @@ Menu to the right:
 2. Choose 'Edit'
 3. Choose 'Data Source' in the Menu 
 4. Choose the radiobutton 'Select data source from repository' and press the [Browse]-button
+5. Choose the name you selected earlier i.e **'RINGdb05'**
 
