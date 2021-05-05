@@ -15,5 +15,6 @@
 5. JDBC DRIVER -> press [UPLOAD]-button
 6. URL (required) -> jdbc:sqlserver://localhost:1433;databaseName=dbname 
 7. -> replace 'localhost' and 'dbname'
-8. use user '******' with psw '*****'
+8. use user ****** with psw *****
 9. Press press [TEST CONNECTION]-button -> IF OK -> 'connection passed' (in green-colour)
+10. save the db-connection with a name.
