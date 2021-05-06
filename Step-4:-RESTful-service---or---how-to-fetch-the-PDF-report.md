@@ -19,3 +19,28 @@ Cygwin64-terminal, 'curl' är inbyggt
 # postman
 
 # VB.NET
+
+`Imports System`
+`Imports System.Net`
+
+`Module Program`
+    `Sub Main(args As String())`
+        `Console.WriteLine("Hej Världen !")`
+        `Using client As New WebClient`
+            `' Set one of the headers.`
+            `client.Headers("User-Agent") = "Mozilla/4.0"`
+            `client.Credentials = New NetworkCredential("*****", "*****")`
+
+
+            `Try`
+                `client.DownloadFile("http://<ipadress>/jasperserver/rest_v2/reports/RCReports/<name-of-report>.pdf",`
+                                `"C:\Users\ingierli\Postman\<filename>.pdf")`
+            `Catch ex As Exception`
+                `Console.WriteLine("Error !" + ex.Message)`
+            `End Try`
+            `Console.WriteLine("Success")`
+
+        `End Using`
+
+    `End Sub`
+`End Module`
