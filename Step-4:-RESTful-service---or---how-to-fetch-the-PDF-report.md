@@ -34,8 +34,8 @@ Module Program
 
 
             Try
-                client.DownloadFile("http://193.10.57.100/jasperserver/rest_v2/reports/RCReports/FyndIN210409.pdf",
-                                "C:\Users\ingierli\Postman\jasper-2.pdf")
+                client.DownloadFile("http://xxxxx/jasperserver/rest_v2/reports/RCReports/FyndIN210409.pdf",
+                                "C:\Users\xxxx\Postman\jasper-2.pdf")
             Catch ex As Exception
                 Console.WriteLine("Error !" + ex.Message)
             End Try
