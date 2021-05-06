@@ -20,27 +20,29 @@ Cygwin64-terminal, 'curl' är inbyggt
 
 # VB.NET
 
-`Imports System`
-`Imports System.Net`
+`
+Imports System
+Imports System.Net
 
-`Module Program`
-    `Sub Main(args As String())`
-        `Console.WriteLine("Hej Världen !")`
-        `Using client As New WebClient`
-            `' Set one of the headers.`
-            `client.Headers("User-Agent") = "Mozilla/4.0"`
-            `client.Credentials = New NetworkCredential("*****", "*****")`
+Module Program
+    Sub Main(args As String())
+        Console.WriteLine("Hej Världen !")
+        Using client As New WebClient
+            ' Set one of the headers.
+            client.Headers("User-Agent") = "Mozilla/4.0"
+            client.Credentials = New NetworkCredential("******", "*******")
 
 
-            `Try`
-                `client.DownloadFile("http://<ipadress>/jasperserver/rest_v2/reports/RCReports/<name-of-report>.pdf",`
-                                `"C:\Users\ingierli\Postman\<filename>.pdf")`
-            `Catch ex As Exception`
-                `Console.WriteLine("Error !" + ex.Message)`
-            `End Try`
-            `Console.WriteLine("Success")`
+            Try
+                client.DownloadFile("http://<ip-adress>/jasperserver/rest_v2/reports/RCReports/<report-name>.pdf",
+                                "C:\Users\xxxxx\yyyyy\<choose-a-filename>.pdf")
+            Catch ex As Exception
+                Console.WriteLine("Error !" + ex.Message)
+            End Try
+            Console.WriteLine("Success")
 
-        `End Using`
+        End Using
 
-    `End Sub`
-`End Module`
+    End Sub
+End Module
+`
