@@ -20,7 +20,8 @@ Cygwin64-terminal, 'curl' är inbyggt
 
 # VB.NET
 
-`Imports System
+****************************
+ Imports System
 Imports System.Net
 
 Module Program
@@ -29,12 +30,12 @@ Module Program
         Using client As New WebClient
             ' Set one of the headers.
             client.Headers("User-Agent") = "Mozilla/4.0"
-            client.Credentials = New NetworkCredential("******", "*******")
+            client.Credentials = New NetworkCredential("user", "bitnami")
 
 
             Try
-                client.DownloadFile("http://<ip-adress>/jasperserver/rest_v2/reports/RCReports/<report-name>.pdf",
-                                "C:\Users\xxxxx\yyyyy\<choose-a-filename>.pdf")
+                client.DownloadFile("http://193.10.57.100/jasperserver/rest_v2/reports/RCReports/FyndIN210409.pdf",
+                                "C:\Users\ingierli\Postman\jasper-2.pdf")
             Catch ex As Exception
                 Console.WriteLine("Error !" + ex.Message)
             End Try
@@ -44,4 +45,4 @@ Module Program
 
     End Sub
 End Module
-`
+
