@@ -20,8 +20,7 @@ Cygwin64-terminal, 'curl' är inbyggt
 
 # VB.NET
 
-`
-Imports System
+`Imports System
 Imports System.Net
 
 Module Program
