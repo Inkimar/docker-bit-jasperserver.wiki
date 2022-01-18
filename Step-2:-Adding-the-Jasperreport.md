@@ -1,7 +1,7 @@
 # Add the JasperReport
 
 1. right-click on 'RCReports'-folder
-2. 'Add Resource' -> 'JasperReportä
+2. 'Add Resource' -> 'JasperReport'
 
 ## New Form
 Menu to the right:
